@@ -14,8 +14,12 @@ Each user will have their own profile with the user's:
 - Posts
 - Liked posts 
 
-### 5.  
+### 5. Friending (1 day)
+- Each user will be able to add or remove a friend.
 
-### 6.  
+### 6. Comments/posting on each others’ walls (1 days)
+- Users will have the ability to post comments on other user's pages/walls
+- This will only be allowed if the users are "connected".
+### 7. News Feed (2 days)
+- The user will have a personalized feed of posts from "friended" people/users
 
-### 7.  
