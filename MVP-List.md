@@ -5,6 +5,7 @@ TwoFacedBook is a clone of Facebook, a social-media website on which users can c
 ### 1. Hosting on Heroku (0.5 days)
 
 ### 2. User Authentication (3 days)
+- Users will be able to create an account and log in securely.
 
 ### 3. Production Readme (0.5 days)
 
