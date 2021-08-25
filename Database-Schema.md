@@ -49,22 +49,22 @@
 + `author_id` references `users`
 + `parent_post_id` references `posts` 
 
-## `follows`
+## `friends`
 
 | column name       | data type | details                           |
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
-| `follower_id`     | integer   | not null, indexed, foreign key    |
-| `followee_id`     | integer   | not null, indexed, foreign key    |
+| `friender_id`     | integer   | not null, indexed, foreign key    |
+| `friendee_id`     | integer   | not null, indexed, foreign key    |
 | `created_at`      | datetime  | not null                          |
 | `updated_at`      | datetime  | not null                          |
 
-+ index on `[:follower_id, :followee_id], unique: true`
-+ index on `followee_id`
-+ `follower_id` references `users`
-+ `followee_id` references `users`
++ index on `[:friender_id, :friendee_id], unique: true`
++ index on `friendee_id`
++ `friender_id` references `users`
++ `friendee_id` references `users`
 
-// We don't need a separate index for `follower_id` because indexing on multiple columns together also gives us the benefit of having indexed on the first column
+// We don't need a separate index for `friender_id` because indexing on multiple columns together also gives us the benefit of having indexed on the first column
 
 
 ## `likes`
