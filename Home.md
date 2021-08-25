@@ -2,7 +2,7 @@ Welcome to the TwoFacedBook wiki!
 
 # TwoFacedBook Proposal
 
-+ [MVP List] (mvp-List)
++ [MVP List](mvp-List)
 + [Database Schema] (database-schema)
 + [Sample State] (sample-state)
 + [Frontend Routes and Components] (frontend-routes-and-components)
