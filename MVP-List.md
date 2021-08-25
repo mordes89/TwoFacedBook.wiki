@@ -8,8 +8,11 @@ TwoFacedBook is a clone of Facebook, a social-media website on which users can c
 
 ### 3. Production Readme (1 day)
 
-### 4. Profiles 
-- Each user will have their own profile. This will include all the personal settings, posts, and 
+### 4. Profiles (3 days)
+Each user will have their own profile with the user's: 
+- Personal settings
+- Posts
+- Liked posts 
 
 ### 5.  
 
