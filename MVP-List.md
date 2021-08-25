@@ -4,27 +4,28 @@ TwoFacedBook is a clone of Facebook, a social-media website on which users can c
 
 ### 1. Hosting on Heroku (0.5 days)
 
-### 2. User Authentication (3 days)
+### 2. User Authentication (2 days)
 - Users will be able to create an account and log in securely.
 
-### 3. Production Readme (0.5 days)
-
-### 4. Profiles (2 days)
+### 3. Profiles (2 days)
 Each user will have their own profile with the user's: 
 - Personal settings
 - Posts
 - Liked posts 
 
+### 4. Comments/posting (2 day)
+- Users will be able to create, remove, update, and delete posts on their own wall.
+- Users will have the ability to post comments on other user's pages/walls
+- This will only be allowed if the users are "connected".
+
 ### 5. Friending (1 day)
 - Users will be able to find other users.
 - Each user will be able to add or remove a friend.
 
-### 6. Comments/posting on each others’ walls (1 day)
-- Users will have the ability to post comments on other user's pages/walls
-- This will only be allowed if the users are "connected".
-
-### 7. News Feed (2 days)
+### 6. News Feed (2 days)
 - The user will have a personalized feed of posts from "friended" people/users
+
+### 7. Production Readme (0.5 days)
 
 
 ## Bonus
