@@ -44,7 +44,7 @@ Notes:
     - `Input field for posting` 
     - `Side Navbars`
 
-- `/name`
+- `/users/:userId`
     - `ProfileBanner`
     - `UserInfo`
     - `Posts`
