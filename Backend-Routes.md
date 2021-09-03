@@ -27,7 +27,6 @@ profile friends, comments
 - `DELETE /api/replies/:id` - destroy a specific reply
 
 ### `likes`
-- `GET /api/likes` - return all likes
 - `GET /api/likes/:id` - returns a specific like
 - `POST /api/likes` - create a new like
 - `DELETE /api/likes/:id` - destroy a specific like
