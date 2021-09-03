@@ -8,30 +8,21 @@
 | `email`           | string    | not null, indexed, unique             |
 | `password_digest` | string    | not null                              |
 | `session_token`   | string    | not null, indexed, unique             |
-| `created_at`      | datetime  | not null                              |
-| `updated_at`      | datetime  | not null                              |
-
-+ index on `email, unique: true`
-+ index on `session_token, unique: true`
-
-## `user_info`
-
-| column name       | data type | details                               |
-|:------------------|:---------:|:--------------------------------------|
-| `id`              | integer   | not null, primary key                 |
 | `first_name`      | string    | not null, indexed                     |
 | `last_name`       | string    | not null, indexed                     |
 | `profile_pic`     | string    |                                       |
 | `work`            | text      | indexed                               |
 | `school`          | string    | indexed                               |
 | `relationship`    | string    | indexed                               |
-| `friends`         | string    |                                       |
 | `bio`             | text      |                                       |
 | `birthday`        | date      | not null                              |
-| `user_id`         | integer   | not null, indexed, foreign key        |
+| `created_at`      | datetime  | not null                              |
+| `updated_at`      | datetime  | not null                              |
 
++ index on `email, unique: true`
++ index on `session_token, unique: true`
 + index on `first_name`, `last_name`, `work`, `school`, `relationship`
-+ `user_id` references `users`
+
 
 ## `posts`
 | column name       | data type | details                               |
@@ -64,21 +55,6 @@
 + `author_id` references `users`
 + `parent_post_id` references `posts` 
 
-## `friends`
-
-| column name       | data type | details                              |
-|:------------------|:---------:|:-------------------------------------|
-| `id`              | integer   | not null, primary key                |
-| `connected`       | boolean   |                                      |
-| `friender_id`     | integer   | not null, indexed, foreign key       |
-| `friendee_id`     | integer   | not null, indexed, foreign key       |
-
-+ index on `[:friender_id, :friendee_id], unique: true`
-+ index on `friendee_id`
-+ `friender_id` references `users`
-+ `friendee_id` references `users`
-
-
 ## `likes`
 
 | column name       | data type | details                              |
@@ -98,4 +74,19 @@
 
 // Always has a post_id - could be referencing the parent post of a reply_id.
 
+## `friend requests`
+
+| column name       | data type | details                              |
+|:------------------|:---------:|:-------------------------------------|
+| `id`              | integer   | not null, primary key                |
+| `connected`       | boolean   |                                      |
+| `friender_id`     | integer   | not null, indexed, foreign key       |
+| `friendee_id`     | integer   | not null, indexed, foreign key       |
+
++ index on `[:friender_id, :friendee_id], unique: true`
++ index on `friendee_id`
++ `friender_id` references `users` (current user)
++ `friendee_id` references `users`
+
+// `connected` toggles to true once friendee approves the friend-request
 
