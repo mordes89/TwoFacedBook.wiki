@@ -37,3 +37,16 @@ profile friends, comments
 - `GET /api/friend_requests/connected` - return all approved friend requests (aka all friends)
 - `POST /api/friends` - create a friend request
 - `DELETE /api/friends/:id` - delete/revoke friend_request
+
+
+### `profile_pics`
+- `GET /api/users/:id/profile_pics` - return user's profile_pic url
+- `POST /api/users/:id/profile_pics` - create a new profile_pic
+- `PATCH /api/users/:id/profile_pics/:pic_id` - edit profile_pic
+- `DELETE /api/users/:id/profile_pics/:pic_id` - destroy a profile_pic
+
+### `profile_pics`
+- `GET /api/users/:id/work` - return user's work
+- `POST /api/users/:id/work` - create a new work
+- `PATCH /api/users/:id/work/:work_id` - edit work
+- `DELETE /api/users/:id/work/:work_id` - destroy work entry
