@@ -1,45 +1,39 @@
 # Backend Routes
-
-## HTML
-- `GET /` `StaticPagesController#root`
-
-## API Endpoints
+profile friends, comments
 
 ### `users`
-- `GET /api/posts/:post_id/users` returns list of users that liked a particular post
-- `GET /api/replies/:reply_id/users` returns list of users that liked a particular reply
-- `GET /api/users/:id` - returns details of a single user, their posts
-- `POST /api/users` - sign up a new user, returns current user information (the new user)
-- `PATCH /api/users/:id` - edit a user (only when id is current user)
-- `GET /api/users/search` - custom route, used with a query string, returns users matching a search for the search suggestions and people tab of the search results
+- `GET /api/users` - return all users
+- `GET /api/users/:id` - return a specific user
+- `POST /api/users` - create a new user
+- `PATCH /api/users/:id` - edit a specific user 
+- `DELETE /api/users/:id` - destroy! a user
 
 ### `session`
-- `POST /api/session` - log in - returns current user information
-- `DELETE api/session` - log out
+- `POST /api/session` - log in - (sessions#create)
+- `DELETE api/session` - log out (sessions#destroy)
 
 ### `posts`
-- `GET /api/posts` - returns recent posts from users the current user follows
-- `GET /api/posts/:id` - returns the information for a single post. Including its replies and some user information for the post and each reply
-- `POST /api/posts` - creates a new post, returns that new post's information
-- `PATCH /api/posts/:id` - edits a particular post, returns that post's new information
-- `DELETE /api/posts/:id` - deletes a post
-- `GET /api/posts/search` - custom route, used with query string - searches contents of post for search string and returns matching posts with some user information
+- `GET /api/posts` - return all posts
+- `GET /api/posts/:id` - returns a specific post
+- `POST /api/posts` - create a new post
+- `PATCH /api/posts/:id` - edit a specific post
+- `DELETE /api/posts/:id` - destroy a specific post
 
 ### `replies`
-- `GET /api/users/:user_id/replies` - returns a user's replies to populate the 'posts & replies' tab of the user profile page
-- `GET /api/replies/:id` - returns information for a particular reply, its parent post, and its replies as well as some user information for each
-- `POST /api/posts/:post_id/replies` - creates a new reply for a post, returns information about the new reply and parent post
-- `PATCH /api/replies/:id` - edits a particular reply and returns the reply's new information
-- `DELETE /api/replies/:id` - deletes a reply
-
-Note: We don't need route for `GET /api/posts/:post_id/replies` as that information will be returned as part of the `GET /api/posts/:id` request
+- `GET /api/replies` - return all replies
+- `GET /api/replies/:id` - returns a specific reply
+- `POST /api/replies` - create a new reply
+- `PATCH /api/replies/:id` - edit a specific reply
+- `DELETE /api/replies/:id` - destroy a specific reply
 
 ### `likes`
-- `GET /api/users/:user_id/likes` - returns post information and some user information of the liked posts for the 'likes' tab of the user profile page
-- `POST /api/posts/:post_id/likes` - Like a post
-- `POST /api/replies/:reply_id/likes` - Like a reply
-- `DELETE /api/likes/:id` - Unlike a post or reply (deletes the like)
+- `GET /api/likes` - return all likes
+- `GET /api/likes/:id` - returns a specific like
+- `POST /api/likes` - create a new like
+- `DELETE /api/likes/:id` - destroy a specific like
 
-### `follows`
-- `POST /api/users/:user_id/follows` - follow a user
-- `DELETE /api/follow/:id` - unfollow a user
+### `friend_requests`
+- `GET /api/friend_requests` - return all friend requests (if `connected`=true, the request was approved)
+- `GET /api/friend_requests/connected` - return all approved friend requests (aka all friends)
+- `POST /api/friends` - create a friend request
+- `DELETE /api/friends/:id` - delete/revoke friend_request
