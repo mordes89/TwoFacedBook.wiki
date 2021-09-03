@@ -69,11 +69,9 @@
 | column name       | data type | details                              |
 |:------------------|:---------:|:-------------------------------------|
 | `id`              | integer   | not null, primary key                |
+| `connected`       | boolean   |                                      |
 | `friender_id`     | integer   | not null, indexed, foreign key       |
 | `friendee_id`     | integer   | not null, indexed, foreign key       |
-| `connected`       | boolean   |                                      |
-| `created_at`      | datetime  | not null                             |
-| `updated_at`      | datetime  | not null                             |
 
 + index on `[:friender_id, :friendee_id], unique: true`
 + index on `friendee_id`
@@ -87,7 +85,7 @@
 |:------------------|:---------:|:-------------------------------------|
 | `id`              | integer   | not null, primary key                |
 | `liker_id`        | integer   | not null, indexed, foreign key       |
-| `post_id`         | integer   | indexed, foreign key                 |
+| `post_id`         | integer   | not null, indexed, foreign key       |
 | `reply_id`        | integer   | indexed, foreign key                 |
 | `created_at`      | datetime  | not null                             |
 | `updated_at`      | datetime  | not null                             |
@@ -98,5 +96,6 @@
 + `post_id` references `replies` or `posts`
 + `reply_id` references `replies` or `replies`
 
+// Always has a post_id - could be referencing the parent post of a reply_id.
 
 
