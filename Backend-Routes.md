@@ -45,8 +45,20 @@ profile friends, comments
 - `PATCH /api/users/:id/profile_pics/:pic_id` - edit profile_pic
 - `DELETE /api/users/:id/profile_pics/:pic_id` - destroy a profile_pic
 
-### `profile_pics`
+### `work`
 - `GET /api/users/:id/work` - return user's work
 - `POST /api/users/:id/work` - create a new work
 - `PATCH /api/users/:id/work/:work_id` - edit work
 - `DELETE /api/users/:id/work/:work_id` - destroy work entry
+
+### `school`
+- `GET /api/users/:id/school` - return user's school
+- `POST /api/users/:id/school` - create a new school
+- `PATCH /api/users/:id/school/:school_id` - edit school
+- `DELETE /api/users/:id/school/:school_id` - destroy school entry
+
+### `relationship`
+- `GET /api/users/:id/relationship` - return user's relationship
+- `POST /api/users/:id/relationship` - create a new relationship
+- `PATCH /api/users/:id/relationship/:relationship_id` - edit relationship
+- `DELETE /api/users/:id/relationship/:relationship_id` - destroy relationshipentry
