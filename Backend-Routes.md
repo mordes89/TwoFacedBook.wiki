@@ -61,4 +61,16 @@ profile friends, comments
 - `GET /api/users/:id/relationship` - return user's relationship
 - `POST /api/users/:id/relationship` - create a new relationship
 - `PATCH /api/users/:id/relationship/:relationship_id` - edit relationship
-- `DELETE /api/users/:id/relationship/:relationship_id` - destroy relationshipentry
+- `DELETE /api/users/:id/relationship/:relationship_id` - destroy relationship entry
+
+### `bio`
+- `GET /api/users/:id/bio` - return user's bio
+- `POST /api/users/:id/bio` - create a new bio
+- `PATCH /api/users/:id/bio/:bio_id` - edit bio
+- `DELETE /api/users/:id/bio/:bio_id` - destroy bio entry
+
+### `birthday`
+- `GET /api/users/:id/birthday` - return user's birthday
+- `POST /api/users/:id/birthday` - create a new birthday
+- `PATCH /api/users/:id/birthday/:birthday_id` - edit birthday
+- `DELETE /api/users/:id/birthday/:birthday_id` - destroy birthday 
