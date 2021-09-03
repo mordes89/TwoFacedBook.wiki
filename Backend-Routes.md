@@ -5,7 +5,7 @@ profile friends, comments
 - `GET /api/users` - return all users
 - `GET /api/users/:id` - return a specific user
 - `POST /api/users` - create a new user
-- `PATCH /api/users/:id` - edit a specific user 
+- `PATCH /api/users/:id` - edit a specific user's info
 - `DELETE /api/users/:id` - destroy! a user
 
 ### `session`
@@ -37,40 +37,3 @@ profile friends, comments
 - `GET /api/friend_requests/connected` - return all approved friend requests (aka all friends)
 - `POST /api/friends` - create a friend request
 - `DELETE /api/friends/:id` - delete/revoke friend_request
-
-
-### `profile_pics`
-- `GET /api/users/:id/profile_pics` - return user's profile_pic url
-- `POST /api/users/:id/profile_pics` - create a new profile_pic
-- `PATCH /api/users/:id/profile_pics/:pic_id` - edit profile_pic
-- `DELETE /api/users/:id/profile_pics/:pic_id` - destroy a profile_pic
-
-### `work`
-- `GET /api/users/:id/work` - return user's work
-- `POST /api/users/:id/work` - create a new work
-- `PATCH /api/users/:id/work/:work_id` - edit work
-- `DELETE /api/users/:id/work/:work_id` - destroy work entry
-
-### `school`
-- `GET /api/users/:id/school` - return user's school
-- `POST /api/users/:id/school` - create a new school
-- `PATCH /api/users/:id/school/:school_id` - edit school
-- `DELETE /api/users/:id/school/:school_id` - destroy school entry
-
-### `relationship`
-- `GET /api/users/:id/relationship` - return user's relationship
-- `POST /api/users/:id/relationship` - create a new relationship
-- `PATCH /api/users/:id/relationship/:relationship_id` - edit relationship
-- `DELETE /api/users/:id/relationship/:relationship_id` - destroy relationship entry
-
-### `bio`
-- `GET /api/users/:id/bio` - return user's bio
-- `POST /api/users/:id/bio` - create a new bio
-- `PATCH /api/users/:id/bio/:bio_id` - edit bio
-- `DELETE /api/users/:id/bio/:bio_id` - destroy bio entry
-
-### `birthday`
-- `GET /api/users/:id/birthday` - return user's birthday
-- `POST /api/users/:id/birthday` - create a new birthday
-- `PATCH /api/users/:id/birthday/:birthday_id` - edit birthday
-- `DELETE /api/users/:id/birthday/:birthday_id` - destroy birthday 
