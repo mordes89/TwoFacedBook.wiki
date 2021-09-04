@@ -1,6 +1,9 @@
 # Backend Routes
 profile friends, comments
 
+## HTML
+- `GET /` `StaticPagesController#root`
+
 ### `users`
 - `GET /api/users` - return all users
 - `GET /api/users/:id` - return a specific user
