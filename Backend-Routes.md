@@ -12,8 +12,8 @@ profile friends, comments
 - `DELETE /api/users/:id` - destroy! a user
 
 ### `session`
-- `POST /api/session` - log in - (sessions#create)
-- `DELETE api/session` - log out (sessions#destroy)
+- `POST /api/session` - log in - (session#create)
+- `DELETE api/session` - log out (session#destroy)
 
 ### `posts`
 - `GET /api/posts` - return all posts
