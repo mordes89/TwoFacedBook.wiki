@@ -66,7 +66,7 @@
 | `created_at`      | datetime  | not null                             |
 | `updated_at`      | datetime  | not null                             |
 
-+ index on `[:liked_id, :liker_id], unique: true`
++ index on `[:post_id, :liker_id], unique: true`
 + index on `liker_id`
 + `liker_id` references `users`
 + `post_id` references `replies` or `posts`
