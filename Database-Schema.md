@@ -39,7 +39,7 @@
 
 //body might need to be updated to allow for things other than just text
 
-## `replies`
+## `comments`
 | column name       | data type | details                               |
 |:------------------|:---------:|:--------------------------------------|
 | `id`              | integer   | not null, primary key                 |
